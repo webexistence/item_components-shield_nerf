@@ -7,13 +7,13 @@
           "type": ["mob_attack", "mob_attack_no_aggro", "player_attack"],
           "base": 0,
           "factor": 0.7,
-          "horizontal_blocking_angle": 30
+          "horizontal_blocking_angle": 45
         },
         {
           "type": ["arrow", "mob_projectile", "fireball"],
           "base": 0,
           "factor": 0.7,
-          "horizontal_blocking_angle": 30
+          "horizontal_blocking_angle": 45
         },
         {
           "type": ["explosion", "player_explosion"],
