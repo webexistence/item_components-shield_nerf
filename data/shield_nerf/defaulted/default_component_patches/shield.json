@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:shield",
-  "components": {
+  "elements": "minecraft:shield",
+  "patch": {
     "minecraft:blocks_attacks": {
       "damage_reductions": [
         {

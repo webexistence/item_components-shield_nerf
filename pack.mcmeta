@@ -1,7 +1,7 @@
 {
-	"pack": {
-		"pack_format": 48,
-		"description": "Nerf shields to function like classic sword blocking. Requires the mod 'Item Components' by boyonk.",
-		"supported_formats": [48, 999]
-	}
+  "pack": {
+    "description": "Nerf shields to function similarly to classic sword blocking. Requires the mod 'Defaulted' by Alexandra-Myers.",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+  }
 }
