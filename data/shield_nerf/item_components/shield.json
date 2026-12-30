@@ -1,0 +1,29 @@
+{
+  "targets": "minecraft:shield",
+  "components": {
+    "minecraft:blocks_attacks": {
+      "damage_reductions": [
+        {
+          "type": ["mob_attack", "mob_attack_no_aggro", "player_attack"],
+          "base": 0,
+          "factor": 0.7,
+          "horizontal_blocking_angle": 30
+        },
+        {
+          "type": ["arrow", "mob_projectile", "fireball"],
+          "base": 0,
+          "factor": 0.7,
+          "horizontal_blocking_angle": 30
+        },
+        {
+          "type": ["explosion", "player_explosion"],
+          "base": 0,
+          "factor": 0.6,
+          "horizontal_blocking_angle": 45
+        }
+      ],
+      "block_sound": "item.shield.block",
+      "disabled_sound": "item.shield.break"
+    }
+  }
+}
